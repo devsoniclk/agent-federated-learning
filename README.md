@@ -109,7 +109,7 @@ where utility $U(S) = \text{CosineSimilarity}\left(\frac{1}{|S|} \sum_{j \in S} 
 ## Installation
 
 ```bash
-pip install agent-federated-learning
+pip install "git+https://github.com/devsoniclk/agent-federated-learning.git"
 ```
 
 Or using `uv`:
